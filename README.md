@@ -1,8 +1,6 @@
 # Apex Moto — Mobile app (TP 5)
 
-React Native + Expo (JavaScript) client for the existing **Apex Moto** shop. It talks to the **existing**
-Express/MongoDB backend in `../ecommerce-backend` — no new backend, no new database, no mock data, no fake login.
-The website (`../moto-shop`) and the backend were not modified.
+React Native + Expo (JavaScript) client for the existing **Apex Moto** shop.
 
 ## Features
 | TP 5 requirement | Where |
