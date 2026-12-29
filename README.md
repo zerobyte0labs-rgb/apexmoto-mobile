@@ -64,5 +64,5 @@ src/utils/             cart logic, catalog filters, validation, jwt, format
 tests/                 unit + contract stub
 ```
 
-## Not included
-No checkout/orders (not in TP 5 and no backend endpoint), no wishlist, no create/edit/delete products (those protected endpoints exist but the website has no UI for them either).
+
+No checkout/orders (not in TP 5 and no backend endpoint), no wishlist, no create/edit/delete products (those protected endpoints exist but the website has no UI for them either)
